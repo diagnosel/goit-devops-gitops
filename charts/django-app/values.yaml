@@ -1,6 +1,6 @@
 image:
   repository: 073078215248.dkr.ecr.eu-north-1.amazonaws.com/lesson-8-9-django
-  tag: 2-d6c7aafefd3d
+  tag: 3-0df2f80b5125
   pullPolicy: IfNotPresent
 existingSecret: django-app-secrets
 replicaCount: 2
